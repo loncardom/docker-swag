@@ -70,7 +70,7 @@ certbot-dns-netcup              1.4.4                 python
 certbot-dns-njalla              2.0.2                 python                   
 certbot-dns-nsone               5.0.0                 python                   
 certbot-dns-ovh                 5.0.0                 python                   
-certbot-dns-porkbun             0.5.1                 python                   
+certbot-dns-porkbun             0.10.1                 python                   
 certbot-dns-rfc2136             5.0.0                 python                   
 certbot-dns-route53             5.0.0                 python                   
 certbot-dns-sakuracloud         5.0.0                 python                   
